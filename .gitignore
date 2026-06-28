@@ -1,0 +1,19 @@
+# React
+base/frontend/node_modules/
+base/frontend/dist/
+base/frontend/.env
+
+# Laravel
+base/backend/vendor/
+base/backend/node_modules/
+base/backend/.env
+base/backend/storage/logs/*
+base/backend/storage/framework/cache/*
+base/backend/storage/framework/sessions/*
+base/backend/storage/framework/views/*
+base/backend/bootstrap/cache/*.php
+base/backend/public/storage
+
+# OS
+.DS_Store
+Thumbs.db
